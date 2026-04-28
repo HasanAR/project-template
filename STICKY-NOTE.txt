@@ -1,0 +1,23 @@
+╔══════════════════════════════════════╗
+║     CLAUDE CODE - STICKY NOTE        ║
+╠══════════════════════════════════════╣
+║                                      ║
+║  NEW PROJECT:                        ║
+║  git clone [template] [name]         ║
+║  cd [name] && ./setup.sh             ║
+║  claude → /prime                     ║
+║                                      ║
+║  EXISTING:                           ║
+║  cd [folder]                         ║
+║  claude → /prime                     ║
+║                                      ║
+╠══════════════════════════════════════╣
+║                                      ║
+║  COMMANDS:                           ║
+║  /prime   ← START HERE               ║
+║  /plan    ← make plan                ║
+║  /execute ← build                    ║
+║  /evolve  ← fix                      ║
+║  /wrap    ← END HERE                 ║
+║                                      ║
+╚══════════════════════════════════════╝

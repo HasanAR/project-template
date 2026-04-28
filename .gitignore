@@ -1,0 +1,31 @@
+# Environment
+.env
+.env.local
+*.pem
+*.key
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build
+dist/
+build/
+.next/
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# Caches
+.cache/
+storage/logs/*
+storage/framework/cache/*
+
+# Temp
+tmp/
+*.tmp
